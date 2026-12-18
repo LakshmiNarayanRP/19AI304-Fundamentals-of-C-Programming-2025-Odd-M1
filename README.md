@@ -64,7 +64,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 <img width="442" height="307" alt="image" src="https://github.com/user-attachments/assets/1552267c-e8f8-4303-a924-4fb7610345ee" />
 
 # Output:
-<img width="1993" height="789" alt="72bcceef-a783-4413-a794-3bf79022afc2" src="https://github.com/user-attachments/assets/347fa757-df4c-46f7-b71b-83b04ab4ffa2" />
+<img width="1600" height="633" alt="watermarked_img_17412414268355495443" src="https://github.com/user-attachments/assets/7fe6620f-e413-4d10-8cb3-a9727274adc5" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -183,7 +183,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+<img width="500" height="442" alt="image" src="https://github.com/user-attachments/assets/d5b834aa-4df7-4e29-8c63-77acae4d5ac4" />
+
 # Output:
+<img width="1152" height="864" alt="watermarked_img_9697864456808211212" src="https://github.com/user-attachments/assets/09343a44-9e14-4a01-9ee2-c122e7e9d9d7" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 

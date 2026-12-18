@@ -134,7 +134,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+<img width="435" height="515" alt="image" src="https://github.com/user-attachments/assets/842f9191-094d-4a37-943e-206fe1256c82" />
+
 # Output:
+<img width="1600" height="633" alt="watermarked_img_18115299160372951048" src="https://github.com/user-attachments/assets/05ea9113-537b-43f8-80d8-548a1f1ca344" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 

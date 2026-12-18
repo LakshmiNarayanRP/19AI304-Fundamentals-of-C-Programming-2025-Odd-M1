@@ -26,16 +26,7 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
-
-#include <stdio.h>
-int main()
-{
-    printf("%d\n", 10);
-    printf("%f\n", 10.5);
-    printf("%c\n", 'A');
-    printf("%s\n", "Hello World");
-    return 0;
-}
+<img width="312" height="286" alt="image" src="https://github.com/user-attachments/assets/bb6f7f4e-0b92-4fe2-88ef-09184202507d" />
 
 # Output:
 <img width="2001" height="786" alt="82e7c2b7-c3d0-404e-99d4-f106bc354800" src="https://github.com/user-attachments/assets/69cae8ee-79e3-476b-a15d-4b5f0c941705" />
@@ -70,19 +61,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
-
-#include <stdio.h>
-#define PI 3.14
-int main()
-{
-    const int DAYS = 7;
-    printf("Value of PI: %.2f\n", PI);
-    printf("Number of days: %d\n", DAYS);
-    return 0;
-}
+<img width="442" height="307" alt="image" src="https://github.com/user-attachments/assets/1552267c-e8f8-4303-a924-4fb7610345ee" />
 
 # Output:
-<img width="1994" height="789" alt="1ad691df-6287-4844-9033-2ce519b12859" src="https://github.com/user-attachments/assets/48644bd6-42db-460c-8aa2-118d1793fd11" />
+<img width="1993" height="789" alt="72bcceef-a783-4413-a794-3bf79022afc2" src="https://github.com/user-attachments/assets/347fa757-df4c-46f7-b71b-83b04ab4ffa2" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.

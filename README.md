@@ -89,8 +89,14 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+<img width="426" height="405" alt="image" src="https://github.com/user-attachments/assets/d04f5bdc-c8a2-4574-8928-b258ea113671" />
+
 # Output:
+<img width="1600" height="633" alt="watermarked_img_16069085968816009360" src="https://github.com/user-attachments/assets/0e8721f8-9f5f-4481-ba26-17bd0b4621a7" />
+
 # Result: 
+Thus, the program was implemented and executed successfully, and the required output was obtained.
+
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
